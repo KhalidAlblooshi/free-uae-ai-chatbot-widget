@@ -16,7 +16,7 @@ Deploy, test, and configure your custom bilingual AI agent instantly on the prod
 To embed this automated AI customer support bubble into your website, paste the following script tag right before the closing `</body>` tag of your website's main HTML file:
 
 ```html
-<script src="https://k-devs.net/chatbot.js?id=YOUR_BUSINESS_ID"></script>
+<script src="https://app.k-devs.net/chatbot.js?id=YOUR_BUSINESS_ID"></script>
 ```
 
 ### Key Features:
